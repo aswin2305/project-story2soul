@@ -1,0 +1,209 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Story2Soul</title>
+
+    <!-- Bootstrap CSS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet"
+          href="{% static 'website/css/style.css' %}">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand d-flex align-items-center"
+   href="/">
+
+    <img src="{% static 'website/img/logo.png' %}"
+         alt="Story2Soul Logo"
+         width="50"
+         height="50"
+         class="me-2 rounded-circle">
+
+    <span class="fw-bold">
+        Story2Soul
+    </span>
+
+</a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse"
+             id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/about/">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/services/">Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/portfolio/">Portfolio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/contact/">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- Main Content -->
+
+{% block content %}
+{% endblock %}
+
+
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white pt-5 pb-3">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- Brand -->
+            <div class="col-md-4 mb-4">
+
+                <h3 style="color: wheat;">Story2Soul</h3>
+
+                <p>
+                    Creative digital agency focused on branding,
+                    storytelling, design, and modern web experiences.
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-4">
+
+                <h4 style="color: wheat;">Quick Links</h4>
+
+                <ul class="list-unstyled">
+
+                    <li>
+                        <a href="/"
+                           class="text-white text-decoration-none">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/about/"
+                           class="text-white text-decoration-none">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/services/"
+                           class="text-white text-decoration-none">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/portfolio/"
+                           class="text-white text-decoration-none">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/contact/"
+                           class="text-white text-decoration-none">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-4">
+
+                <h4 style="color: wheat;">Contact</h4>
+
+                <p>Email: info@story2soul.com</p>
+
+                <p>Phone: +91 98765 43210</p>
+
+                <p>Location: Tamil Nadu, India</p>
+
+            </div>
+
+        </div>
+
+        <hr class="bg-light">
+
+        <div class="text-center">
+
+            <p class="mb-0" style="color: wheat;">
+                © 2026 Story2Soul. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- jQuery -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+
+<script src="{% static 'website/js/script.js' %}"></script>
+
+</body>
+</html>

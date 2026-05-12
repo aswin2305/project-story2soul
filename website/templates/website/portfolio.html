@@ -1,0 +1,70 @@
+{% extends 'website/base.html' %}
+{% load static %}
+{% block content %}
+
+<section class="container py-5">
+
+    <div class="text-center mb-5" style="color: wheat;">
+
+        <h1>Our Portfolio</h1>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card">
+
+                <img src="{% static 'website/img/portfolio1.jpg' %}"
+                     class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5>E-Commerce Website</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card">
+
+                <img src="{% static 'website/img/portfolio2.jpg' %}"
+                     class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5>Food Ordering Website</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card">
+
+                <img src="https://www.shutterstock.com/image-photo/woman-photographer-camera-on-set-600nw-2649152085.jpg"
+                     class="card-img-top">
+
+                <div class="card-body">
+
+                    <h5>Photography Project</h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

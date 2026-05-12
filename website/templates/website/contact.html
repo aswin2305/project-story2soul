@@ -1,0 +1,104 @@
+{% extends 'website/base.html' %}
+
+{% block content %}
+
+<section class="container py-5">
+
+    <div class="text-center mb-5" style="color: wheat;">
+        <h1>Contact Us</h1>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <!-- SUCCESS MESSAGE -->
+            {% if messages %}
+
+                {% for message in messages %}
+
+                    <div class="alert alert-success alert-dismissible fade show mb-3"
+                         role="alert">
+
+                        {{ message }}
+
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="alert">
+                        </button>
+
+                    </div>
+
+                {% endfor %}
+
+            {% endif %}
+
+            <!-- CONTACT FORM -->
+            <form method="POST"
+                  class="shadow p-4 rounded bg-light">
+
+                {% csrf_token %}
+
+                <div class="mb-3">
+
+                    <label>Name</label>
+
+                    <input type="text"
+                           name="name"
+                           class="form-control"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                           name="email"
+                           class="form-control"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label>Message</label>
+
+                    <textarea name="message"
+                              rows="5"
+                              class="form-control"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-dark">
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+    setTimeout(function () {
+
+        let alertBox = document.querySelector('.alert');
+
+        if(alertBox){
+            alertBox.style.display = 'none';
+        }
+
+    }, 3000);
+
+</script>
+
+{% endblock %}
